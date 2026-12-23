@@ -81,43 +81,50 @@ Detection performance can vary depending on the document content and selected de
 
 ## 5. Project Structure
 
-pii-anonymization/
+```text
+DocuShield/
 │
 ├── backend/
 │   ├── app/
 │   │   ├── database/
+│   │   │   ├── __init__.py
 │   │   │   ├── connection.py
 │   │   │   └── models.py
+│   │   │
 │   │   ├── services/
+│   │   │   ├── __init__.py
 │   │   │   ├── anonymizer.py
 │   │   │   ├── document_highlighter.py
 │   │   │   ├── document_processor.py
 │   │   │   ├── llm_detector.py
 │   │   │   ├── pii_detector.py
 │   │   │   └── pii_summary.py
-│   │   ├── utils/
+│   │   │
+│   │   ├── __init__.py
 │   │   └── main.py
 │   │
-│   ├── uploads/
-│   ├── anonymized/
-│   ├── requirements.txt
 │   ├── evaluate_detectors.py
 │   ├── evaluation_dataset.py
+│   ├── requirements.txt
 │   ├── test_pii_detector.py
-│   ├── test_pipeline.py
-│   └── docushield.db
+│   └── test_pipeline.py
 │
 ├── frontend/
+│   ├── public/
 │   ├── src/
+│   │   ├── assets/
 │   │   ├── App.jsx
 │   │   ├── App.css
 │   │   ├── index.css
 │   │   └── main.jsx
+│   │
 │   ├── package.json
-│   └── package-lock.json
+│   ├── package-lock.json
+│   └── vite.config.js
 │
-├── venv/
+├── .gitignore
 └── README.md
+```
 
 *Note: The structure above highlights the main project components. Other supporting files may also be present.*
 
