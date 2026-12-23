@@ -82,7 +82,7 @@ Detection performance can vary depending on the document content and selected de
 ## 5. Project Structure
 
 ```text
-DocuShield/
+pii-anonymization/
 │
 ├── backend/
 │   ├── app/
