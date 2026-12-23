@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local database and uploaded documents
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/
+backend/anonymized/
+
+# Node.js
+node_modules/
+frontend/dist/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
