@@ -82,7 +82,7 @@ await fetchHistory();
 
       await fetchHistory();
 
-    } catch (err) {
+    } catch {
       setError("Unable to anonymize the document. Please try again.");
     } finally {
       setLoading(false);
@@ -113,7 +113,7 @@ await fetchHistory();
       link.remove();
 
       window.URL.revokeObjectURL(url);
-    } catch (err) {
+    } catch {
       setError("Unable to highlight the document. Please try again.");
     } finally {
       setLoading(false);
