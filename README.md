@@ -290,7 +290,57 @@ The detector test suite contains 15 test cases.
 - The current implementation is a local prototype and does not include user authentication or role-based access control.
 - Uploaded documents and detected PII are stored locally; production deployment would require stronger data protection and access controls.
 
-## 11. Future Enhancements
+## 11. ## Implementation Verification
+
+The following steps can be used to verify the implementation locally.
+
+### 1. Backend Setup
+- Install the dependencies listed in `backend/requirements.txt`.
+- Start the FastAPI backend using Uvicorn.
+- The SQLite database (`docushield.db`) is created automatically when the backend initializes.
+
+### 2. Frontend Setup
+- Install frontend dependencies using `npm install`.
+- Start the React development server using `npm run dev`.
+- Access the application through the local development URL.
+
+### 3. Functional Verification
+Verify the following features through the application:
+
+- Upload PDF, DOCX, and TXT documents.
+- Extract document text and detect PII.
+- Switch between Presidio and Qwen 2.5 3B detection.
+- View detected PII and category-wise summaries.
+- Select specific PII categories for anonymization.
+- Download anonymized documents.
+- Highlight detected PII in the original PDF and DOCX documents.
+- View previously processed documents in the history section.
+
+### 4. Database Verification
+- SQLite stores document metadata and processing information.
+- Detection records store identified PII categories and values.
+- Anonymization records store the selected categories and anonymization history.
+- Document history can be retrieved through the `/documents` API endpoint.
+
+### 5. Automated Testing and Evaluation
+The repository includes scripts for verifying detector functionality and evaluating detection performance:
+
+- `test_pii_detector.py` – Tests PII detection functionality.
+- `test_pipeline.py` – Tests the document processing and anonymization pipeline.
+- `evaluate_detectors.py` – Evaluates detector performance using a manually annotated dataset.
+
+### 6. Runtime Files
+The following files and directories are generated locally during execution and are intentionally excluded from version control:
+
+- `venv/` – Python virtual environment.
+- `node_modules/` – Frontend dependencies.
+- `docushield.db` – Local SQLite database.
+- `uploads/` – Uploaded documents.
+- `anonymized/` – Generated anonymized and highlighted documents.
+
+These files are created or populated when the application runs and do not need to be committed to the repository.
+
+## 12. Future Enhancements
 
 - OCR support for scanned documents.
 - Improved preservation of original document formatting.
@@ -300,7 +350,7 @@ The detector test suite contains 15 test cases.
 - Larger and more diverse evaluation datasets.
 - Improved detection accuracy through further model evaluation and refinement.
 
-## 12. Project Objective
+## 13. Project Objective
 
 DocuShield demonstrates how traditional NLP techniques and locally hosted Large Language Models can be combined to build a document intelligence application that helps identify and protect sensitive personal information.
 
