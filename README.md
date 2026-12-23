@@ -11,7 +11,7 @@ It supports PDF, DOCX, and TXT files and provides two detection approaches: Pres
 - **Multiple PII Detectors:** Choose between Presidio + spaCy and Qwen 2.5 3B.
 - **PII Detection and Classification:** Identify sensitive information and classify it into categories.
 - **PII Summary:** View total detections and category-wise counts.
-- **PII Highlighting:** Highlight detected information in the application preview.
+- **PII Highlighting:** Visually highlight detected PII in the application preview and generate downloadable highlighted PDF and DOCX documents.
 - **Highlighted Downloads:** Download PDF and DOCX documents with PII highlighted.
 - **Selective Anonymization:** Choose which PII categories to anonymize.
 - **Anonymized Downloads:** Generate anonymized PDF, DOCX, and TXT files.
@@ -110,7 +110,14 @@ pii-anonymization/
 │   └── test_pipeline.py
 │
 ├── frontend/
+│   ├── .gitignore
+│   ├── eslint.config.js
+│   ├── index.html
+│   │
 │   ├── public/
+│   │   ├── favicon.svg
+│   │   └── icons.svg
+│   │
 │   ├── src/
 │   │   ├── assets/
 │   │   ├── App.jsx
@@ -126,7 +133,7 @@ pii-anonymization/
 └── README.md
 ```
 
-*Note: The structure above highlights the main project components. Other supporting files may also be present.*
+*Note: The structure above highlights the main project components. Other supporting files may also be present. Runtime files such as venv/, node_modules/, docushield.db, uploads/, and anonymized/ are intentionally excluded from version control.*
 
 ## 6. Installation and Setup
 
@@ -140,7 +147,7 @@ pii-anonymization/
 ### Step 1: Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/TRUPTHIBM/DocuShield.git pii-anonymization
 cd pii-anonymization
 ```
 
@@ -149,9 +156,8 @@ cd pii-anonymization
 ```bash
 python3.11 -m venv venv
 source venv/bin/activate
-```
-
 pip install -r backend/requirements.txt
+```
 
 ### Step 3: Download the LLM
 
@@ -358,8 +364,11 @@ The project compares rule-based and model-based detection approaches while provi
 
 ---
 
-**Project:** DocuShield – AI-Powered Document Intelligence and PII Anonymization  
-**Backend:** Python + FastAPI  
-**Frontend:** React + Vite  
-**Database:** SQLite  
-**AI Models:** Presidio + spaCy and Qwen 2.5 3B
+## 14. Project Information
+
+- **Project:** DocuShield – AI-Powered Document Intelligence and PII Anonymization
+- **Backend:** Python, FastAPI
+- **Frontend:** React, Vite
+- **Database:** SQLite
+- **Detection Approaches:** Microsoft Presidio + spaCy and Qwen 2.5 3B
+- **LLM Runtime:** Ollama
