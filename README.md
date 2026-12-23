@@ -290,7 +290,7 @@ The detector test suite contains 15 test cases.
 - The current implementation is a local prototype and does not include user authentication or role-based access control.
 - Uploaded documents and detected PII are stored locally; production deployment would require stronger data protection and access controls.
 
-## 11. ## Implementation Verification
+## 11. Implementation Verification
 
 The following steps can be used to verify the implementation locally.
 
