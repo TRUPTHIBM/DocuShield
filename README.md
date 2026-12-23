@@ -11,7 +11,7 @@ It supports PDF, DOCX, and TXT files and provides two detection approaches: Pres
 - **Multiple PII Detectors:** Choose between Presidio + spaCy and Qwen 2.5 3B.
 - **PII Detection and Classification:** Identify sensitive information and classify it into categories.
 - **PII Summary:** View total detections and category-wise counts.
-- **PII Highlighting:** Visually highlight detected PII in the application preview and generate downloadable highlighted PDF and DOCX documents.
+- **PII Highlighting:** Visually highlight detected PII in the application preview.
 - **Highlighted Downloads:** Download PDF and DOCX documents with PII highlighted.
 - **Selective Anonymization:** Choose which PII categories to anonymize.
 - **Anonymized Downloads:** Generate anonymized PDF, DOCX, and TXT files.
